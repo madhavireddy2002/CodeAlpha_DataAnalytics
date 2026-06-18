@@ -59,6 +59,8 @@ The dataset contains information about:
 - Correlation Heatmap
 - Top Products Analysis
 - Distribution of Sales and Profit
+  <img width="807" height="523" alt="image" src="https://github.com/user-attachments/assets/c78c3cc6-dd98-48b0-b71e-0b7ec4bf30ec" />
+
 
 ## Key Insights
 
@@ -169,7 +171,8 @@ Through this project, I learned:
 
 ## Dashboard Preview
 
-Screenshots of the dashboard are available in the `screenshots` folder.
+Screenshots of the dashboard <img width="949" height="504" alt="image" src="https://github.com/user-attachments/assets/61646208-098e-41d2-a49e-7832a1ad9c1d" />
+
 
 ## Author
 
