@@ -174,7 +174,7 @@ Through this project, I learned:
 Screenshots of the dashboard <img width="949" height="504" alt="image" src="https://github.com/user-attachments/assets/61646208-098e-41d2-a49e-7832a1ad9c1d" />
 
 
-## Author
+
 
 Machannagari Madhaavi 
 
